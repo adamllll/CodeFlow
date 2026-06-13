@@ -1,0 +1,81 @@
+!.gitignore
+.env
+.env.local
+.env.*
+!.env.example
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### ignore logs
+logs/
+pid.log
+*.jar
+*.jar.bak
+*.jar.tmp
+*.log
+
+### Python cache
+__pycache__/
+*.py[cod]
+
+### Local agent/tool artifacts
+.codex/tmp/
+.codex-artifacts/
+.playwright-mcp/
+.agents/
+.claude/
+
+### Local legacy study notes
+docs/notes/
+
+### Browser-saved page leftovers
+*Zone.Identifier
+*.duplicate-*
+*.下载
+
+### .DS_Store
+
+**/.DS_Store
+.dev-port
+
+
+# 支付证书相关移除
+codeflow-web/src/main/resources/cert
+/.mvn
+*.class
+codeflow-web/src/test/java/com/github/paicoding/forum/test/ai/TestZhipu.java
+codeflow-web/src/test/java/com/github/paicoding/forum/test/ai/TestChatGPT.java
+codeflow-web/src/test/java/com/github/paicoding/forum/test/ai/AllToolsTest.java
+codeflow-web/src/main/java/com/github/paicoding/forum/web/javabetter/top/copydown/OSSUtil.java
+codeflow-web/src/main/java/com/github/paicoding/forum/web/javabetter/top/image/Convert2OSS.java
+codeflow-web/src/main/java/com/github/paicoding/forum/web/javabetter/zsxq/Random.java
